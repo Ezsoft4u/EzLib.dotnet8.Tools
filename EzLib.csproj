@@ -8,7 +8,7 @@
     <!-- NuGet 套件必要中繼資料 -->
     <IsPackable>true</IsPackable>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
-    <Version>1.0.22</Version>
+    <Version>1.0.23</Version>
   </PropertyGroup>
 
   <!-- 宣告對 ASP.NET Core 共用框架的相依性，讓擴充方法在安裝方正確解析 -->
@@ -28,7 +28,7 @@
     <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.5" />
     <PackageReference Include="Microsoft.Data.Sqlite" Version="9.0.16" />
     <PackageReference Include="Serilog.Sinks.MSSqlServer" Version="9.0.3" />
-    <PackageReference Include="System.Text.Json" Version="10.0.5" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>

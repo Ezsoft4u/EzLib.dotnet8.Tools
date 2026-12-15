@@ -2,14 +2,15 @@
 <package>
   <metadata>
     <id>EzLib.dotnet8.Tools</id>
-    <version>1.0.22</version>
+    <version>1.0.23</version>
     <title>EzLib .NET8 Library</title>
     <authors>MarkChu</authors>
     <owners>Ezsoft4u Studio Inc.</owners>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <license type="expression">MIT</license>
     <description>EzLib 是一個 .NET 8 公用工具程式庫，提供 Serilog 整合、郵件寄送服務（多收件人 / 附件 / Debug 支援）、SystemMonitor 即時系統監控 API、MonitorCollector 定時收集與 Dashboard、SMS 通知、LINE Messaging API 及 SQL Server / SQLite 儲存後端等功能。</description>
-    <releaseNotes>1.0.22 - Log Viewer 新增 ZIP 下載，保留完整原始 log 內容與檔名，沿用既有存取驗證，下載後自動清除暫存檔。
+    <releaseNotes>1.0.23 - System.Text.Json 升級至 10.0.16，修補 CVE-2026-128145 與 CVE-2026-136570。
+1.0.22 - Log Viewer 新增 ZIP 下載，保留完整原始 log 內容與檔名，沿用既有存取驗證，下載後自動清除暫存檔。
 1.0.21 - Align Azure.Identity, Microsoft.Data.SqlClient, and Microsoft.Data.Sqlite dependency versions for .NET 8 consumers.
 1.0.20 - Resolve Log Viewer relative log directories from the host ContentRootPath and default file matching to all files so .log outputs are listed.
 1.0.19 - Pin Serilog.AspNetCore dependency to 9.0.x for .NET 8 consumers.
@@ -37,7 +38,7 @@
         <dependency id="Serilog.Sinks.Console" version="6.1.1" />
         <dependency id="Serilog.Sinks.File" version="7.0.0" />
         <dependency id="Serilog.Sinks.MSSqlServer" version="9.0.3" />
-        <dependency id="System.Text.Json" version="10.0.5" />
+        <dependency id="System.Text.Json" version="10.0.16" />
       </group>
     </dependencies>
     <frameworkReferences>

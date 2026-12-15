@@ -104,3 +104,17 @@ No immediate next action. `EzLib.dotnet8.Tools` version `1.0.21` is published an
 - 2026-06-05: `nuget pack .\EzLib.nuspec -OutputDirectory $env:TEMP\EzLibPackCheck-1.0.21` produced `EzLib.dotnet8.Tools.1.0.21.nupkg`, and inspected metadata showed the aligned dependency versions.
 - 2026-06-05: `nuget push` returned `Your package was pushed` for `EzLib.dotnet8.Tools.1.0.21.nupkg`.
 - 2026-06-05: `https://www.nuget.org/packages/EzLib.dotnet8.Tools/1.0.21` returned HTTP 200 and flat-container index included `1.0.21`.
+
+
+## 2026-12-15：System.Text.Json 安全修補
+
+- csproj 與 nuspec 已同步升級至 10.0.16；26 項 Release 測試及建置通過。
+- 本機掃描已無 System.Text.Json 警示；SQLite 與 PKCS 間接相依仍有既有警示。
+- 未提交、推送或發布；完整驗證與中央記憶待同步內容見 .ai/SESSIONS/2026-12-15-system-text-json-security.md。
+
+
+## 1.0.23 發布準備
+
+- 使用者已授權提交並發布 NuGet。csproj 與 nuspec 版本同步為 1.0.23，發布說明及套件 README 已更新。
+- 版本更新後 Release 建置與 26 項測試通過，保留既有 SMS nullable 警告。
+- 將沿用既有 GitHub Actions OIDC 發布流程；發布結果待後續驗證。

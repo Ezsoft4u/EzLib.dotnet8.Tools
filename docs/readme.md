@@ -181,6 +181,7 @@ app.UseLogViewer(); // 預設 /logs
 ## 版本歷史
 | 版本 | 說明 |
 |------|------|
+| 1.0.23 | System.Text.Json 升級至 10.0.16，修補 CVE-2026-128145 與 CVE-2026-136570。 |
 | 1.0.x | 郵件 + 簡訊 + Serilog 基礎整合 |
 | 1.1.x | SystemMonitor（本機監控 API）|
 | 1.2.x | MonitorCollector（遠端多主機收集 + Dashboard + SQLite 支援）|
