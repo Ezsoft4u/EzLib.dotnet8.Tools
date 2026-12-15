@@ -117,3 +117,12 @@ dotnet build EzLib.sln
 - 使用者已授權提交並發布 NuGet。csproj 與 nuspec 版本同步為 1.0.23，發布說明及套件 README 已更新。
 - 版本更新後 Release 建置與 26 項測試通過，保留既有 SMS nullable 警告。
 - 將沿用既有 GitHub Actions OIDC 發布流程；發布結果待後續驗證。
+
+
+## 1.0.23 發布完成
+
+- 修補提交 ede20bc 已推送 origin/main。
+- GitHub Actions https://github.com/Ezsoft4u/EzLib.dotnet8.Tools/actions/runs/49445368894 成功，雲端 26 項測試全部通過；OIDC 發布回覆 Your package was pushed。
+- GitHub Dependabot 開啟警示已為 0。NuGet 公開索引與版本頁仍待完成索引，不將發布成功等同於索引完成。
+- 套件 EzLib.dotnet8.Tools 1.0.23，System.Text.Json 最低版本為 10.0.16。
+- SQLite 與 PKCS 既有本機間接相依警示仍待另行處理。
